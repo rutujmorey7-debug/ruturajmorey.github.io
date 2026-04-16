@@ -1,2 +1,23 @@
-# ruturajmorey.github.io
-Official portfolio of Ruturaj Morey, featuring full-stack web development projects, finance-based applications, and interactive platforms. Includes the Money Game app with trading simulation, portfolio tracking, and leaderboard system.
+# 💰 Money Game App
+
+A finance simulation web app built by **Ruturaj Morey**.
+
+## 🚀 Features
+- Stock trading simulation
+- Portfolio management
+- Leaderboard system
+- Interactive dashboard
+
+## 🛠️ Tech Stack
+- HTML, CSS, JavaScript
+- Python (Flask)
+- SQLite
+
+## 🌐 Live Demo
+https://ruturajmorey.github.io
+
+## 📄 Privacy Policy
+https://ruturajmorey.github.io/privacy.html
+
+## 👨‍💻 Developer
+Ruturaj Morey
